@@ -7,7 +7,7 @@ Math and CS at UCLA. I mostly work on AI agents, vision models, and medical AI.
 - [Yale](https://www.gersteinlab.org/), working on [CellForge](https://github.com/gersteinlab/CellForge)
 - [Carnegie Mellon](https://xulabs.github.io/), working on brain MRIs
 - [Johns Hopkins](https://bodymaps.wse.jhu.edu/), working on [BodyMaps](https://github.com/BodyMaps/BodyMaps-website)
-- ThinkNeuro, working on patent-pending neurotech
+- [ThinkNeuro](https://github.com/sahielbose/ThinkNeuro-Opioid-Overdose-ML), working on patent-pending neurotech
 
 I also co-wrote [a paper](https://doi.org/10.5281/zenodo.24910535) on whether AI can spot falls and seizures on video.
 
