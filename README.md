@@ -2,7 +2,7 @@
 
 # Sahiel Bose
 
-Math and CS at UCLA. I mostly work on AI agents, vision models, and medical AI.
+Computer Science & Mathematics at UCLA. I mostly work on AI agents, vision models, and medical AI.
 
 ### Research
 
