@@ -4,6 +4,7 @@ Math and CS at UCLA. I mostly work on AI agents, vision models, and medical AI.
 
 ## Research
 
+- **BruinML at UCLA**, working on [training VLMs with RL and generalization vs. memorization in neural nets](https://bruinml.us/)
 - **Yale**, working on [CellForge](https://github.com/gersteinlab/CellForge)
 - **Carnegie Mellon**, working on [brain MRIs](https://xulabs.github.io/)
 - **Johns Hopkins**, working on [BodyMaps](https://github.com/BodyMaps/BodyMaps-website)
