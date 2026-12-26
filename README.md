@@ -1,19 +1,23 @@
 # Sahiel Bose
 
-I study CS & Math at UCLA. I build agentic AI systems, medical AI, and neurotech wearables.
+Math and CS at UCLA. I mostly work on AI agents, vision models, and medical AI.
 
----
+**Research**
 
-- **Research Software Engineer** @ Johns Hopkins University (BodyMaps), medical-AI on 3D CT atlases
-- **Research Engineer** @ ThinkNeuro LLC, pending non-provisional patent in neurotech + ML
-- Built **[Optivia](https://github.com/Optivia-ai/optivia)**, an agentic task-graph platform (macOS desktop app)
+- [Yale](https://www.gersteinlab.org/), working on [CellForge](https://github.com/gersteinlab/CellForge)
+- [Carnegie Mellon](https://xulabs.github.io/), working on brain MRIs
+- [Johns Hopkins](https://bodymaps.wse.jhu.edu/), working on [BodyMaps](https://github.com/BodyMaps/BodyMaps-website)
+- ThinkNeuro, working on patent-pending neurotech
 
----
+I also co-wrote [a paper](https://doi.org/10.5281/zenodo.24910535) on whether AI can spot falls and seizures on video.
 
-- 1st Place @ Apify x Scalekit Hackathon · **HealthFlow**, a multi-agent system that carries an emergency call from 911 dispatch to approved physician orders
-- 2nd Place @ Qualcomm x Meta x PyTorch Foundation Hackathon · **SixthSense**, a wearable running four on-device models to guide blind and low-vision users
-- Finalist (Top 6 of 115) @ Anthropic x Abridge x Lightspeed Hackathon · **Vigil**, a continuous ER waiting-room re-triage agent using pose-based fall and seizure detection
+**Hackathons**
 
----
+- [FigureForge](https://github.com/sahielbose/FigureForge-GeminixExa), 1st for Best Use of Apify at Gemini x Exa
+- [HealthFlow](https://github.com/PranavAchar01/HealthFlow-ApifyxScalekit), 1st at Scalekit x Apify
+- [SixthSense](https://github.com/shanayg15/SixthSense-QualcommxMeta), 2nd at Qualcomm x Meta x PyTorch
+- [Vigil](https://github.com/PranavAchar01/Vigil-AnthropicxLightspeedxAbridge-Hackathon), Finalist at Anthropic x Abridge x Lightspeed
 
-[LinkedIn](https://www.linkedin.com/in/sahiel-bose/) · [Email](mailto:sahielbose@ucla.edu) · [Website](https://www.sahielbose.com)
+**Links**
+
+[Website](https://www.sahielbose.com), [LinkedIn](https://www.linkedin.com/in/sahiel-bose/), [Email](mailto:sahielbose@ucla.edu)
